@@ -11,7 +11,7 @@ Your contact form is now fully configured in the backend (`src/app/api/contact/r
 5. Open your project folder (`sr-tech-solutions`) and create a file named `.env.local`.
 6. Add the following lines to `.env.local` without any spaces:
    ```env
-   EMAIL_USER=pasula.sravanthi123@gmail.com
+   EMAIL_USER=prashanthcustq@gmail.com
    EMAIL_PASS=your_16_character_app_password
    ```
 7. Restart your development server (`Ctrl + C` then `npm run dev`). Your contact form will now send genuine emails directly to your inbox instantly!

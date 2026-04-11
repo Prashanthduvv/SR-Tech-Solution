@@ -17,7 +17,7 @@ export async function POST(req) {
 
     const mailOptions = {
       from: process.env.EMAIL_USER,
-      to: 'pasula.sravanthi123@gmail.com', // Admin email
+      to: 'prashanthcustq@gmail.com', // Admin email
       subject: `New Lead: ${name} via SR Tech Solutions`,
       text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
       html: `
